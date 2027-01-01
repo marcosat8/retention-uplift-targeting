@@ -16,6 +16,8 @@ No se trata de predecir quién comprará, sino de estimar cuánto cambia la prob
 | **Comparar S-learner, T-learner, X-learner y *class transformation*** | Cubren las dos formas principales de estimar uplift con un coste bajo |
 | **Coeficiente Qini como métrica principal**, con validación cruzada y un conjunto de test que se usa una sola vez | Fijar una métrica de antemano evita elegir el modelo a conveniencia |
 | **Elegir clientes por beneficio esperado** (`uplift × valor − coste`) con un presupuesto, frente a un *top-k* como referencia | La decisión final es de negocio, no solo estadística |
+| **Comparar tres estrategias en el conjunto de test:** no enviar SMS, enviarlo a clientes al azar y enviarlo a los que elige el modelo | El SMS se repartió al azar, así que se puede medir su efecto real en los clientes elegidos sin lanzar otra campaña |
+| **Escribir un [plan de test A/B](plan-ab.md), sin ejecutarlo** | Los datos históricos no garantizan que el modelo funcione en campañas futuras; el plan explica cómo comprobarlo |
 
 Los costes y valores por cliente no vienen en los datos: serán supuestos documentados, con análisis de sensibilidad.
 
