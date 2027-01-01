@@ -1,0 +1,49 @@
+# Local working notes (not published)
+/docs/design.md
+/docs/teoria/
+/docs/teoria-proyecto.pdf
+/design/
+/.atl/
+
+# Data (anchored to the root so src/uplift/data/ stays tracked)
+/data/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.databrickscfg
+
+# Databricks Asset Bundles local state
+.databricks/
+
+# Experiment tracking output
+/mlruns/
+/mlartifacts/
+mlflow.db
+
+# Local Spark output
+/spark-warehouse/
+metastore_db/
+derby.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
